@@ -1,4 +1,4 @@
-<div align="center"> <img src="assets/banner.svg" width="100%" alt="Wania Fatima — terminal banner" /> <br/>
+<div align="center"> <img src="banner.svg" width="100%" alt="Wania Fatima — terminal banner" /> <br/>
 
 Portfolio LinkedIn Email
 
