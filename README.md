@@ -3,57 +3,58 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Wania%20Fatima&fontSize=64&fontColor=c9b8ff&fontAlignY=38&animation=twinkling&desc=CS%20Student%20·%20Full-Stack%20Dev%20·%20Systems%20Nerd&descSize=18&descAlignY=60&descColor=a89ec9" />
 
 <a href="https://portfolio-wania-fatima.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=C9B8FF&center=true&vCenter=true&width=600&lines=Building+across+the+stack+%E2%80%94+React+to+C;Writing+compilers+for+fun+%F0%9F%98%85;CS+%40+FAST-NUCES+Karachi+%C2%B7+Class+of+2027;Currently+exploring+AI+%2B+Embedded+Systems;Understand+what%27s+underneath%2C+not+just+what%27s+on+top" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=C9B8FF&center=true&vCenter=true&width=620&lines=Building+across+the+stack+%E2%80%94+React+to+C;Writing+compilers+for+fun+%F0%9F%98%85;CS+%40+FAST-NUCES+Karachi+%C2%B7+Class+of+2027;Currently+exploring+AI+%2B+Embedded+Systems" />
 </a>
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/◈%20Portfolio-c9b8ff?style=for-the-badge&labelColor=0f0c29)](https://portfolio-wania-fatima.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/◈%20LinkedIn-0077B5?style=for-the-badge&labelColor=0f0c29&logo=linkedin&logoColor=white)](https://linkedin.com/in/wania-fatima1)
-[![Email](https://img.shields.io/badge/◈%20Email-D14836?style=for-the-badge&labelColor=0f0c29&logo=gmail&logoColor=white)](mailto:waniaf59@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=waniaf-22&label=Profile%20Views&color=c9b8ff&style=for-the-badge&labelColor=0f0c29)
 
 </div>
 
-<br/>
+<h2 align="center">About Me</h2>
 
-## `~/whoami`
+I'm **Wania Fatima**, from Pakistan 🇵🇰. I'm a CS student at **FAST-NUCES Karachi** (class of 2027), and I like understanding what's underneath, not just what's on top, from React components all the way down to compilers.
 
-```js
-const wania = {
-  role: "CS Student @ FAST-NUCES Karachi",
-  graduating: 2027,
-  location: "Pakistan 🇵🇰",
-  stack: ["React", "TypeScript", "C/C++", "Python"],
-  currentlyBuilding: "full-stack apps + a compiler from scratch",
-  currentlyExploring: ["AI/ML fundamentals", "embedded systems"],
-  philosophy: "understand what's underneath, not just what's on top",
-  funFact: "wrote a compiler before I wrote a resume 😅",
-  openTo: ["internships", "collabs", "hard problems"],
-};
-```
+- 🚀 **Building now:** full-stack apps and a compiler from scratch
+- 🔭 **Exploring:** AI/ML fundamentals and embedded systems
+- 🤝 **Open to:** internships and collaborations
+- 😅 **Fun fact:** I wrote a compiler before I wrote a resume
+- 💬 **Any questions?** Feel free to reach out!
+
+<h2 align="center">Languages and Activity</h2>
 
 <div align="center">
 
-`🎯 AI` &nbsp;·&nbsp; `💻 Full-Stack Web` &nbsp;·&nbsp; `⚙️ Low-Level Systems` &nbsp;·&nbsp; `🔌 Embedded`
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<sub><b>🕸️ Language radar</b></sub>
+<br/>
+<img src="https://quickchart.io/chart?backgroundColor=transparent&width=420&height=320&c=%7B%27type%27%3A%27radar%27%2C%27data%27%3A%7B%27labels%27%3A%5B%27C%2FC%2B%2B%27%2C%27TypeScript%27%2C%27Python%27%2C%27JavaScript%27%2C%27CSS%27%5D%2C%27datasets%27%3A%5B%7B%27data%27%3A%5B30%2C28%2C20%2C12%2C10%5D%2C%27backgroundColor%27%3A%27rgba%28201%2C184%2C255%2C0.25%29%27%2C%27borderColor%27%3A%27%23c9b8ff%27%2C%27pointBackgroundColor%27%3A%27%23c9b8ff%27%2C%27borderWidth%27%3A2%7D%5D%7D%2C%27options%27%3A%7B%27legend%27%3A%7B%27display%27%3Afalse%7D%2C%27scale%27%3A%7B%27ticks%27%3A%7B%27display%27%3Afalse%2C%27beginAtZero%27%3Atrue%7D%2C%27gridLines%27%3A%7B%27color%27%3A%27%23302b63%27%7D%2C%27angleLines%27%3A%7B%27color%27%3A%27%23302b63%27%7D%2C%27pointLabels%27%3A%7B%27fontColor%27%3A%27%23c9b8ff%27%2C%27fontSize%27%3A14%7D%7D%7D%7D" width="320" alt="Language radar" />
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<sub><b>📊 Top languages</b></sub>
+<br/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=waniaf-22&theme=tokyonight&hide_border=true&hide_title=true&layout=compact&langs_count=6&bg_color=0d1117" alt="Top languages" />
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fwaniaf-22&query=%24.public_repos&label=Repositories&style=for-the-badge&color=302b63&labelColor=0f0c29" alt="Repositories" />
+<img src="https://img.shields.io/github/followers/waniaf-22?label=Followers&style=for-the-badge&color=302b63&labelColor=0f0c29" alt="Followers" />
+<br/><br/>
+<img src="https://github-readme-stats.shion.dev/api?username=waniaf-22&theme=tokyonight&hide_border=true&hide_title=true&show_icons=true&hide=issues,contribs&include_all_commits=true&count_private=false&bg_color=0d1117" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com/?user=waniaf-22&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak" />
+
+</td>
+</tr>
+</table>
 
 </div>
 
-<br/>
-
-## ⚡ Right Now
-
-| | |
-|---|---|
-| 🔭 **Building** | Full-stack apps and a compiler from scratch |
-| 🌱 **Learning** | AI/ML fundamentals · embedded systems with Arduino |
-| 🎓 **Studying** | Computer Science at FAST-NUCES Karachi (2027) |
-| 💬 **Ask me about** | React, TypeScript, Supabase, C/C++, compilers |
-| 🤝 **Looking for** | Internships, collaborations, and projects that go deep |
-
-<br/>
-
-## 🧰 Tech Stack
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
 
@@ -82,11 +83,7 @@ const wania = {
 
 </div>
 
-<br/>
-
-## 🚀 Selected Projects
-
-> Things I've built that I'm proud of.
+<h2 align="center">Selected Projects</h2>
 
 <table>
 <tr>
@@ -142,37 +139,13 @@ These three represent the range: systems, web, and games. The rest of my work, i
 </tr>
 </table>
 
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=waniaf-22&theme=tokyonight&hide_border=true&show_icons=true&count_private=false&include_all_commits=true&bg_color=0d1117" />
-&nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=waniaf-22&theme=tokyonight&hide_border=true&layout=compact&langs_count=6&bg_color=0d1117" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=waniaf-22&theme=tokyonight&hide_border=true&background=0d1117" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=waniaf-22&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
-
-</div>
-
-<br/>
-
-## 📈 Activity
+<h2 align="center">Contribution Activity</h2>
 
 <div align="center">
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=waniaf-22&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=c9b8ff&line=c9b8ff&point=ffffff&area=true&area_color=302b63" />
 
 <br/>
-
-**🧊 Contribution Calendar (3D)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/waniaf-22/waniaf-22/main/profile-3d-contrib/profile-night-rainbow.svg" />
@@ -181,30 +154,23 @@ These three represent the range: systems, web, and games. The rest of my work, i
 
 <br/>
 
-**🐍 Contribution Snake**
-
 <img width="100%" src="https://raw.githubusercontent.com/waniaf-22/waniaf-22/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
 
-<br/>
-
-## 🤝 Let's Connect
-
-Got a project, an internship opening, or a weird low-level problem you want to nerd out about? I'd love to hear from you.
+<h2 align="center">Contacts</h2>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-c9b8ff?style=for-the-badge&logo=vercel&logoColor=0f0c29&labelColor=0f0c29)](https://portfolio-wania-fatima.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29)](https://linkedin.com/in/wania-fatima1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0c29)](mailto:waniaf59@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-302b63?style=for-the-badge&logo=vercel&logoColor=c9b8ff&labelColor=302b63)](https://portfolio-wania-fatima.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-302b63?style=for-the-badge&logo=linkedin&logoColor=c9b8ff&labelColor=302b63)](https://linkedin.com/in/wania-fatima1)
+[![Email](https://img.shields.io/badge/GMAIL-302b63?style=for-the-badge&logo=gmail&logoColor=c9b8ff&labelColor=302b63)](mailto:waniaf59@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-302b63?style=for-the-badge&logo=github&logoColor=c9b8ff&labelColor=302b63)](https://github.com/waniaf-22)
 
 <br/>
 
-```
-while (alive) { learn(); build(); ship(); }
-```
+![Profile Views](https://komarev.com/ghpvc/?username=waniaf-22&label=Profile%20Views&color=c9b8ff&style=for-the-badge&labelColor=0f0c29)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&text=while%20(alive)%20%7B%20learn%28%29%3B%20build%28%29%3B%20ship%28%29%3B%20%7D&fontSize=20&fontColor=c9b8ff&fontAlignY=70" />
 
 </div>
