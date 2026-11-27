@@ -1,4 +1,4 @@
-<!-- ================= BANNER & LINKS ================= -->
+<!-- ================= BANNER & SOCIAL LINKS ================= -->
 
 <div align="center">
 
@@ -6,9 +6,18 @@
 
 <br/><br/>
 
-<a href="https://github.com/waniaf-22">GitHub</a>
-&nbsp;·&nbsp;
-<a href="https://portfolio-wania-fatima.vercel.app">Portfolio</a>
+<a href="https://github.com/waniaf-22">
+  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://portfolio-wania-fatima.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=8bafff" />
+</a>
+<a href="https://linkedin.com/in/wania-fatima1">
+  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
 
 </div>
 
@@ -114,9 +123,7 @@ An AI-powered emergency response platform connecting users with nearby hospitals
 </table>
 
 <div align="center">
-
 <sub>More experiments, ideas and builds coming soon.</sub>
-
 </div>
 
 <br/>
